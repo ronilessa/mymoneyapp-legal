@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — My Money</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 32px 20px 64px;
+    line-height: 1.6;
+    color: #1a1a1a;
+  }
+  h1 { color: #1E88E5; font-size: 1.6rem; margin-bottom: 4px; }
+  .updated { color: #666; font-size: 0.9rem; margin-bottom: 32px; }
+  h2 { font-size: 1.15rem; margin-top: 32px; color: #0D47A1; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  a { color: #1E88E5; }
+  .box {
+    background: #f0f6fd;
+    border-left: 4px solid #1E88E5;
+    padding: 12px 16px;
+    border-radius: 4px;
+    margin: 16px 0;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8e8e8; background: #121212; }
+    h2 { color: #64B5F6; }
+    .box { background: #1a2733; }
+    .updated { color: #999; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Política de Privacidade — My Money</h1>
+<p class="updated">Última atualização: 14 de julho de 2026</p>
+
+<p>
+  Este documento explica como o aplicativo <strong>My Money</strong> ("o app"), desenvolvido por
+  Roni Lessa, trata as informações dos seus usuários.
+</p>
+
+<div class="box">
+  <strong>Resumo direto:</strong> todos os seus dados financeiros ficam salvos apenas no seu
+  próprio aparelho. O app não tem servidor, não envia seus dados para a internet e não os
+  compartilha com ninguém.
+</div>
+
+<h2>1. Quais dados o app usa</h2>
+<p>O My Money trabalha com os dados que você mesmo cadastra: contas bancárias, cartões de
+crédito, transações, categorias e orçamentos. Esses dados são gravados em um banco de dados
+local (SQLite) dentro do próprio aparelho.</p>
+
+<h2>2. Acesso a notificações</h2>
+<p>O recurso principal do app é ler notificações de aplicativos de bancos já instalados no seu
+celular (ex.: extrato de compra no cartão, PIX recebido) para sugerir automaticamente o
+lançamento de uma transação. Para isso, o Android pede uma permissão especial de "acesso a
+notificações".</p>
+<ul>
+  <li>O conteúdo das notificações é processado <strong>inteiramente no seu aparelho</strong>; nada
+  é enviado para fora dele.</li>
+  <li>Apenas notificações de aplicativos bancários reconhecidos são analisadas; as demais são
+  ignoradas.</li>
+  <li>Você pode revogar essa permissão a qualquer momento em
+  Configurações do Android → Apps → Acesso especial → Notificações.</li>
+</ul>
+
+<h2>3. Backup</h2>
+<p>O app permite gerar um arquivo de backup do seu banco de dados, opcionalmente protegido por
+senha (criptografado). Esse arquivo é gerado localmente e fica sob seu controle total — você
+decide onde salvá-lo ou com quem compartilhá-lo (o app em si não o envia a lugar nenhum).</p>
+
+<h2>4. PIN e biometria</h2>
+<p>Se você ativar o bloqueio por PIN ou biometria (impressão digital/rosto), essa verificação é
+feita usando os recursos de segurança do próprio sistema operacional. O app não armazena nem
+tem acesso aos seus dados biométricos — apenas recebe um "sim" ou "não" do Android.</p>
+
+<h2>5. Compartilhamento com terceiros</h2>
+<p>O My Money <strong>não</strong> vende, compartilha ou transmite seus dados a terceiros. Não há
+anúncios, não há bibliotecas de rastreamento/analytics e não há coleta de dados para fins de
+publicidade.</p>
+
+<h2>6. Permissões usadas</h2>
+<ul>
+  <li><strong>Acesso a notificações</strong> — ler notificações bancárias para sugerir lançamentos (item 2).</li>
+  <li><strong>Biometria</strong> — desbloquear o app com impressão digital/rosto.</li>
+  <li><strong>Notificações (postar)</strong> — mostrar avisos de transações pendentes criadas pelo app.</li>
+  <li><strong>Iniciar após reiniciar o aparelho</strong> — manter o acesso a notificações ativo depois que o celular é reiniciado.</li>
+  <li><strong>Armazenamento (Android 12 ou anterior)</strong> — permitir restaurar um arquivo de backup escolhido por você.</li>
+</ul>
+
+<h2>7. Retenção e exclusão dos dados</h2>
+<p>Todos os dados ficam armazenados apenas no seu aparelho. Você pode excluir contas, cartões,
+transações e categorias a qualquer momento dentro do app. Ao desinstalar o app, todos os dados
+locais são apagados pelo próprio sistema Android.</p>
+
+<h2>8. Crianças</h2>
+<p>O My Money não é direcionado a menores de 13 anos e não coleta intencionalmente dados desse
+público.</p>
+
+<h2>9. Alterações nesta política</h2>
+<p>Esta política pode ser atualizada conforme o app evoluir. A data no topo desta página indica
+a versão mais recente.</p>
+
+<h2>10. Contato</h2>
+<p>Dúvidas sobre esta política ou sobre o app? Fale com o desenvolvedor:<br>
+Roni Lessa — <a href="mailto:ronilessadev@gmail.com">ronilessadev@gmail.com</a></p>
+
+</body>
+</html>
